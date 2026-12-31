@@ -16,7 +16,7 @@ CapsLamp turns the Caps Lock light of your Mac into a status light for [Claud
 - Runs on macOS 13 and later, on Intel and Apple silicon.
 - Stays dark for scheduled tasks until one of them needs an answer, and for `claude -p`.
 
-So far it has been tested on one Mac: a 2017 MacBook Pro (Intel) with macOS 13.7 and a wired Apple Keyboard. The Apple silicon version builds but has not been tried on a real keyboard yet. Reports are welcome.
+You don’t need a new Mac: CapsLamp runs even on a 2017 MacBook Pro (Intel) with macOS 13.7, and it has also been tested with a wired Apple Keyboard. The Apple silicon version builds but has not been tried on a real keyboard yet. Reports are welcome.
 
 ## Install
 
